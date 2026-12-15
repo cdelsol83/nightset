@@ -174,3 +174,19 @@ def test_reasoning_is_low_and_dropped_if_xai_rejects_it(monkeypatch):
 def test_research_asks_for_at_most_max_records():
     import builder
     assert "{max_n}" in builder.RESEARCH_PROMPT and config.MAX_RECORDS == 7
+
+
+def test_telegram_failure_never_breaks_a_run(monkeypatch, capsys):
+    import io
+    import urllib.error
+    import telegram
+    monkeypatch.setattr(config, "TELEGRAM_TOKEN", "t")
+    monkeypatch.setattr(config, "TELEGRAM_CHAT_ID", "1")
+    monkeypatch.setattr(config, "DEMO", False)
+
+    def urlopen(url, data=None, timeout=None):
+        raise urllib.error.HTTPError(url, 403, "Forbidden", {}, io.BytesIO(
+            b'{"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}'))
+    monkeypatch.setattr(telegram.urllib.request, "urlopen", urlopen)
+    telegram.send("🎶 Nightset published: X")  # must not raise
+    assert "bot was blocked by the user" in capsys.readouterr().out
