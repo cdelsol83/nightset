@@ -2,226 +2,173 @@
   "slug": "waterfront-and-outdoor-live-music-in-bradenton-fl",
   "title": "Waterfront and outdoor live music in Bradenton, FL",
   "city": "Bradenton",
-  "description": "Waterfront decks, island patios, and outdoor stages around Bradenton, Cortez, Anna Maria Island, and Lakewood Ranch with live music on a weekly or nightly schedule.",
+  "description": "Recurring live-music nights at restaurants, bars, and a brewery in Bradenton and nearby Anna Maria Island, Holmes Beach, and Lakewood Ranch.",
   "records": [
-    {
-      "name": "Swordfish Grill & Tiki Bar",
-      "location": "4628 119th St West, Cortez, FL 34215",
-      "facts": {
-        "music_nights": "7 nights a week 5:00 pm–8:00 pm; Sat & Sun lunch 12:00 pm–4:00 pm",
-        "genres": "unknown",
-        "cover": "unknown",
-        "setting": "waterfront",
-        "venue_type": "restaurant",
-        "food": "full menu",
-        "ages": "unknown",
-        "area": "Cortez",
-        "tags": [
-          "waterfront",
-          "outdoor seating",
-          "dinner menu",
-          "family friendly"
-        ]
-      },
-      "website": "https://www.swordfishgrillcortez.com/",
-      "phone": "941-798-2035",
-      "source": "https://www.swordfishgrillcortez.com/news-events/",
-      "checked": "2026-11-04"
-    },
     {
       "name": "Harry's Grill",
       "location": "9903 Gulf Drive, Anna Maria, FL 34216",
       "facts": {
-        "music_nights": "Mon 6pm–8:30pm; Tue 6pm–8:30pm; Thu–Sat 6pm–8:30pm; Sun 6pm–8:30pm",
+        "music_nights": "Mon 6pm-8:30pm; Tue 6pm-8:30pm; Thu-Sat 6pm-8:30pm; Sun 6pm-8:30pm",
         "genres": "blues, classic covers",
         "cover": "unknown",
-        "setting": "mixed",
+        "setting": "outdoor",
         "venue_type": "restaurant",
         "food": "full menu",
-        "ages": "all ages",
+        "ages": "unknown",
         "area": "Anna Maria",
         "tags": [
           "family friendly",
           "outdoor seating",
           "dog friendly",
-          "dinner menu",
-          "date night"
+          "dinner menu"
         ]
       },
-      "website": "https://www.harrysgrillami.com",
+      "website": "https://www.harrysgrillami.com/",
       "phone": "941-567-5999",
-      "source": "https://www.harrysgrillami.com",
-      "checked": "2026-11-04"
+      "source": "https://www.harrysgrillami.com/",
+      "checked": "2026-12-22"
     },
     {
-      "name": "The Ugly Grouper",
-      "location": "5704 Marina Dr., Holmes Beach, FL 34217",
+      "name": "88 Live",
+      "location": "6640 Cortez Rd W, Suite A, Bradenton, FL 34210",
       "facts": {
-        "music_nights": "live music daily",
-        "genres": "beach covers, originals",
+        "music_nights": "Tue 88 Live Jam 7-10 PM; Wed live music 7-10 PM; Thu live music 7-10 PM",
+        "genres": "unknown",
+        "cover": "unknown",
+        "setting": "indoor",
+        "venue_type": "bar",
+        "food": "bar food",
+        "ages": "unknown",
+        "area": "Bradenton",
+        "tags": [
+          "dance floor",
+          "date night",
+          "lively"
+        ]
+      },
+      "website": "https://www.88livebradenton.com/",
+      "phone": "941-900-1133",
+      "source": "https://www.88livebradenton.com/",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "Island Time Bar & Grill",
+      "location": "Bridge Street circle, Anna Maria Island",
+      "facts": {
+        "music_nights": "Nightly 7-10pm",
+        "genres": "unknown",
+        "cover": "unknown",
+        "setting": "waterfront",
+        "venue_type": "bar",
+        "food": "full menu",
+        "ages": "unknown",
+        "area": "Bradenton Beach",
+        "tags": [
+          "waterfront",
+          "dinner menu",
+          "lively"
+        ]
+      },
+      "website": "https://islandtimebarandgrill.com/",
+      "phone": "",
+      "source": "https://islandtimebarandgrill.com/about/",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "Remy's on Main",
+      "location": "Lakewood Main Street, Lakewood Ranch, FL",
+      "facts": {
+        "music_nights": "Thu-Sat and every other Wed at 6 pm (end time not stated)",
+        "genres": "unknown",
         "cover": "unknown",
         "setting": "outdoor",
         "venue_type": "restaurant",
         "food": "full menu",
-        "ages": "all ages",
-        "area": "Holmes Beach",
+        "ages": "unknown",
+        "area": "Lakewood Ranch",
         "tags": [
-          "family friendly",
           "outdoor seating",
           "dinner menu"
         ]
       },
-      "website": "https://www.theuglygrouper.com",
-      "phone": "",
-      "source": "https://www.theuglygrouper.com",
-      "checked": "2026-11-04"
-    },
-    {
-      "name": "Freckled Fin Irish Pub",
-      "location": "5337 Gulf Drive North, Holmes Beach, FL 34217",
-      "facts": {
-        "music_nights": "Live music most nights; Karaoke every Monday 7:30–11:30pm",
-        "genres": "rock, reggae",
-        "cover": "unknown",
-        "setting": "mixed",
-        "venue_type": "pub",
-        "food": "full menu",
-        "ages": "all ages",
-        "area": "Holmes Beach",
-        "tags": [
-          "family friendly",
-          "dog friendly",
-          "outdoor seating",
-          "dinner menu",
-          "late night",
-          "lively"
-        ]
-      },
-      "website": "https://www.freckledfin.com/",
-      "phone": "941.251.3930",
-      "source": "https://www.freckledfin.com/live-music/",
-      "checked": "2026-11-04"
-    },
-    {
-      "name": "Drift-In AMI",
-      "location": "120 Bridge St., Bradenton Beach, FL 34217",
-      "facts": {
-        "music_nights": "almost every night",
-        "genres": "rock, blues",
-        "cover": "unknown",
-        "setting": "mixed",
-        "venue_type": "bar",
-        "food": "unknown",
-        "ages": "unknown",
-        "area": "Bradenton Beach",
-        "tags": [
-          "late night",
-          "lively",
-          "outdoor seating"
-        ]
-      },
-      "website": "https://driftinami.com/",
-      "phone": "",
-      "source": "https://driftinami.com/events",
-      "checked": "2026-11-04"
+      "website": "https://www.remysonmain.com/",
+      "phone": "941-355-9391",
+      "source": "https://www.remysonmain.com/",
+      "checked": "2026-12-22"
     },
     {
       "name": "3 Keys Brewing",
       "location": "2505 Manatee Ave. E, Bradenton, FL 34208",
       "facts": {
-        "music_nights": "every Friday and Saturday",
+        "music_nights": "Almost every Friday and Saturday (hours not stated)",
         "genres": "unknown",
         "cover": "unknown",
-        "setting": "outdoor",
+        "setting": "mixed",
         "venue_type": "brewery",
         "food": "full menu",
-        "ages": "all ages",
+        "ages": "unknown",
         "area": "Bradenton",
         "tags": [
           "family friendly",
-          "dog friendly",
           "outdoor seating",
-          "dinner menu"
+          "dog friendly",
+          "dinner menu",
+          "conversation friendly"
         ]
       },
       "website": "https://www.3keysbrewing.com/",
       "phone": "",
-      "source": "https://www.3keysbrewing.com/about-us/",
-      "checked": "2026-11-04"
+      "source": "https://www.3keysbrewing.com/",
+      "checked": "2026-12-22"
     },
     {
-      "name": "Ed's Tavern",
-      "location": "10719 Rodeo Drive, Lakewood Ranch, FL 34202",
+      "name": "The Ugly Grouper",
+      "location": "5704 Marina Dr., Holmes Beach, FL 34217",
       "facts": {
-        "music_nights": "Fri & Sat 8:00 PM",
-        "genres": "classic rock, acoustic",
-        "cover": "Free",
-        "setting": "mixed",
-        "venue_type": "bar",
-        "food": "full menu",
-        "ages": "all ages",
-        "area": "Lakewood Ranch",
-        "tags": [
-          "family friendly",
-          "no cover",
-          "dinner menu",
-          "late night",
-          "lively",
-          "outdoor seating"
-        ]
-      },
-      "website": "https://edstavernfl.com/",
-      "phone": "(941) 907-0400",
-      "source": "https://edstavernfl.com/things-to-do-lakewood-ranch-free-weeknight-entertainment/",
-      "checked": "2026-11-04"
-    },
-    {
-      "name": "Cortez Kitchen",
-      "location": "4528 119th Street West, Cortez",
-      "facts": {
-        "music_nights": "Monday Night Blues 5:00 pm – 8:00 pm; Fri–Sun live music on the venue calendar",
-        "genres": "blues",
+        "music_nights": "Daily (hours not stated)",
+        "genres": "covers, original",
         "cover": "unknown",
-        "setting": "waterfront",
+        "setting": "outdoor",
         "venue_type": "restaurant",
         "food": "full menu",
         "ages": "unknown",
-        "area": "Cortez",
+        "area": "Holmes Beach",
         "tags": [
-          "waterfront",
+          "family friendly",
+          "outdoor seating",
           "dinner menu"
         ]
       },
-      "website": "https://www.cortezkitchenfl.com/",
+      "website": "https://www.theuglygrouper.com/",
       "phone": "",
-      "source": "https://www.cortezkitchenfl.com/events",
-      "checked": "2026-11-04"
+      "source": "https://www.theuglygrouper.com/",
+      "checked": "2026-12-22"
     },
     {
-      "name": "Anna Maria Island Beach Cafe",
-      "location": "4000 Gulf Drive, Holmes Beach, FL 34217",
+      "name": "Ed's Tavern SR64",
+      "location": "1305 108th Street East, Bradenton, FL 34212",
       "facts": {
-        "music_nights": "weekly live music",
+        "music_nights": "Tue 7 PM; Fri 8 PM; Sat 8 PM",
         "genres": "unknown",
-        "cover": "unknown",
-        "setting": "waterfront",
-        "venue_type": "cafe",
-        "food": "unknown",
-        "ages": "all ages",
-        "area": "Holmes Beach",
+        "cover": "Free",
+        "setting": "indoor",
+        "venue_type": "bar",
+        "food": "full menu",
+        "ages": "unknown",
+        "area": "Bradenton",
         "tags": [
-          "waterfront",
-          "outdoor seating"
+          "no cover",
+          "dinner menu"
         ]
       },
-      "website": "https://www.amibeachcafe.com/",
-      "phone": "(941) 778-0784",
-      "source": "https://www.amibeachcafe.com/about-us",
-      "checked": "2026-11-04"
+      "website": "https://edstavernfl.com/s64/",
+      "phone": "(941) 329-1010",
+      "source": "https://edstavernfl.com/s64/live-music-bradenton-sr64/",
+      "checked": "2026-12-22"
     }
   ],
-  "body_md": "Waterfront and outdoor live music listings include Cortez, Anna Maria, Holmes Beach, Bradenton Beach, Bradenton, and Lakewood Ranch. Swordfish Grill & Tiki Bar lists 5:00–8:00 pm seven nights a week, plus Saturday and Sunday lunch at 12:00–4:00 pm; Harry's Grill lists 6:00–8:30 pm Monday, Tuesday, and Thursday through Sunday; The Ugly Grouper lists live music daily; Freckled Fin Irish Pub lists most nights; Drift-In AMI lists almost every night; and Anna Maria Island Beach Cafe lists weekly live music.\n\n## By night\n\n- **Monday:** Swordfish Grill & Tiki Bar, Harry's Grill, The Ugly Grouper, Cortez Kitchen (blues, 5:00–8:00 pm), Freckled Fin Irish Pub (karaoke, 7:30–11:30 pm).\n- **Tuesday:** Swordfish Grill & Tiki Bar, Harry's Grill, The Ugly Grouper.\n- **Wednesday:** Swordfish Grill & Tiki Bar, The Ugly Grouper.\n- **Thursday:** Swordfish Grill & Tiki Bar, Harry's Grill, The Ugly Grouper.\n- **Friday:** Swordfish Grill & Tiki Bar, Harry's Grill, The Ugly Grouper, 3 Keys Brewing, Ed's Tavern (8:00 pm), Cortez Kitchen.\n- **Saturday:** Swordfish Grill & Tiki Bar, Harry's Grill, The Ugly Grouper, 3 Keys Brewing, Ed's Tavern (8:00 pm), Cortez Kitchen.\n- **Sunday:** Swordfish Grill & Tiki Bar, Harry's Grill, The Ugly Grouper, Cortez Kitchen.\n\n## Good to know\n\n- **Cover:** Ed's Tavern lists a free cover; other listings do not list a cover amount.\n- **Setting:** Waterfront, outdoor, and mixed settings are listed, and outdoor seating is tagged on most listings.\n- **Food:** A full menu is listed at seven venues.\n\n## FAQ\n\n### Which listings are waterfront or outdoor?\nSwordfish Grill & Tiki Bar, Cortez Kitchen, and Anna Maria Island Beach Cafe list waterfront settings; The Ugly Grouper and 3 Keys Brewing list outdoor settings.\n\n### Which listings are all ages?\nHarry's Grill, The Ugly Grouper, Freckled Fin Irish Pub, 3 Keys Brewing, Ed's Tavern, and Anna Maria Island Beach Cafe list all ages.\n\n### What styles are listed?\nListed styles include blues, classic covers, beach covers, originals, rock, reggae, classic rock, and acoustic.",
+  "body_md": "Looking for live music around Bradenton tonight, this page covers set nights at local restaurants, bars, and a brewery, including waterfront and outdoor rooms in Anna Maria, Bradenton Beach, Holmes Beach, and Lakewood Ranch. Times on file run from early evening sets to 10pm where an end time is listed; a few nights are every other Wednesday or almost every Friday and Saturday.\n\n## By night\n\n- **Monday:** Harry's Grill, Island Time Bar & Grill, The Ugly Grouper\n- **Tuesday:** Harry's Grill, 88 Live, Island Time Bar & Grill, Ed's Tavern SR64, The Ugly Grouper\n- **Wednesday:** 88 Live, Island Time Bar & Grill, Remy's on Main (every other Wednesday), The Ugly Grouper\n- **Thursday:** Harry's Grill, 88 Live, Island Time Bar & Grill, Remy's on Main, The Ugly Grouper\n- **Friday:** Harry's Grill, Island Time Bar & Grill, Remy's on Main, 3 Keys Brewing (almost every Friday), Ed's Tavern SR64, The Ugly Grouper\n- **Saturday:** Harry's Grill, Island Time Bar & Grill, Remy's on Main, 3 Keys Brewing (almost every Saturday), Ed's Tavern SR64, The Ugly Grouper\n- **Sunday:** Harry's Grill, Island Time Bar & Grill, The Ugly Grouper\n\n## Good to know\n\n- **Cover:** Ed's Tavern SR64 lists cover as free.\n- **Setting:** Island Time Bar & Grill is waterfront. Harry's Grill, Remy's on Main, and The Ugly Grouper are outdoor. 3 Keys Brewing is mixed. 88 Live and Ed's Tavern SR64 are indoor.\n- **Food:** Full menu at Harry's Grill, Island Time Bar & Grill, Remy's on Main, 3 Keys Brewing, The Ugly Grouper, and Ed's Tavern SR64; bar food at 88 Live.\n\n## FAQ\n\n### Who has waterfront or outdoor music?\nIsland Time Bar & Grill is waterfront, Harry's Grill, Remy's on Main, and The Ugly Grouper are outdoor, and 3 Keys Brewing is mixed.\n\n### Where is cover listed as free?\nEd's Tavern SR64 lists a free cover for Tuesday at 7pm and Friday and Saturday at 8pm.\n\n### What music styles are named?\nHarry's Grill lists blues and classic covers, and The Ugly Grouper lists covers and original music.",
   "citations": [],
   "published": "2026-11-04",
-  "updated": "2026-11-04"
+  "updated": "2026-12-22"
 }
