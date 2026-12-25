@@ -2,63 +2,39 @@
   "slug": "waterfront-and-outdoor-live-music-in-st-petersburg-fl",
   "title": "Waterfront and outdoor live music in St. Petersburg, FL",
   "city": "St. Petersburg",
-  "description": "Recurring live music at waterfront bars, beach decks, breweries, and lounges in St. Petersburg, St. Pete Beach, Treasure Island, and Gulfport.",
+  "description": "Recurring live-music venues on the water and outdoors in St. Petersburg and nearby Gulf beaches, with schedules taken from each venue’s own site.",
   "records": [
     {
       "name": "Jimmy B's Beach Bar",
       "location": "6200 Gulf Blvd, St Pete Beach, FL 33706",
       "facts": {
-        "music_nights": "Daily live music, 365 days a year; open-air stage overlooking the Gulf and a late-night indoor stage",
-        "genres": "unknown",
+        "music_nights": "Live music 365 days a year, every day, on an open-air stage overlooking the Gulf of Mexico and a late-night indoor stage",
+        "genres": "rock, pop, country",
         "cover": "unknown",
         "setting": "mixed",
         "venue_type": "bar",
-        "food": "full menu",
+        "food": "unknown",
         "ages": "unknown",
         "area": "St. Pete Beach",
         "tags": [
           "waterfront",
           "outdoor seating",
-          "dog friendly",
-          "dinner menu",
-          "late night",
-          "lively"
+          "dance floor",
+          "lively",
+          "late night"
         ]
       },
       "website": "https://www.jimmybsbeachbar.com/",
       "phone": "(727) 367-1902",
-      "source": "https://www.jimmybsbeachbar.com/",
-      "checked": "2026-11-04"
-    },
-    {
-      "name": "Ka'Tiki",
-      "location": "8803 West Gulf Blvd., Treasure Island, FL 33706",
-      "facts": {
-        "music_nights": "Live music playing 7 days a week",
-        "genres": "rock, blues, reggae",
-        "cover": "unknown",
-        "setting": "outdoor",
-        "venue_type": "bar",
-        "food": "bar food",
-        "ages": "21+",
-        "area": "Treasure Island",
-        "tags": [
-          "waterfront",
-          "outdoor seating",
-          "21+"
-        ]
-      },
-      "website": "https://www.katikisunsetbeach.com/",
-      "phone": "727-360-2272",
-      "source": "https://www.katikisunsetbeach.com/",
-      "checked": "2026-11-04"
+      "source": "https://www.jimmybsbeachbar.com/meet-the-bands/",
+      "checked": "2026-12-25"
     },
     {
       "name": "Ruby's Elixir",
       "location": "15 3rd St N, St. Petersburg, FL 33701",
       "facts": {
-        "music_nights": "Live music 7 days a week; shows typically begin at 6:30pm, with late-night sets on weekends; early set 6:30pm-9:30pm and main set 10:00pm-2:00am",
-        "genres": "jazz, classic rock, blues",
+        "music_nights": "Live music 7 days a week; Sunday-Friday 6:30pm-9:30pm; Saturdays 3:00pm-6:00pm, 6:30pm-9:30pm, and 10:00pm-2:00am",
+        "genres": "unknown",
         "cover": "unknown",
         "setting": "indoor",
         "venue_type": "bar",
@@ -66,20 +42,67 @@
         "ages": "unknown",
         "area": "Downtown St. Petersburg",
         "tags": [
-          "conversation friendly",
-          "late night"
+          "late night",
+          "lively"
         ]
       },
       "website": "https://rubyselixir.com/",
       "phone": "(727) 898-2442",
-      "source": "https://rubyselixir.com/",
-      "checked": "2026-11-04"
+      "source": "https://rubyselixir.com/live-music-schedule/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "The Ale and the Witch",
+      "location": "111 2nd Ave NE, Saint Petersburg, FL 33701",
+      "facts": {
+        "music_nights": "Weekly live bluegrass jam every Wednesday night 7-9pm; outdoor courtyard concerts with no cover charge",
+        "genres": "blues, rock, bluegrass",
+        "cover": "Free",
+        "setting": "outdoor",
+        "venue_type": "bar",
+        "food": "unknown",
+        "ages": "unknown",
+        "area": "Downtown St. Petersburg",
+        "tags": [
+          "no cover",
+          "outdoor seating",
+          "dog friendly"
+        ]
+      },
+      "website": "http://www.thealeandthewitch.com/",
+      "phone": "",
+      "source": "http://www.thealeandthewitch.com/about",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Mastry's Brewing Co.",
+      "location": "7701 Blind Pass Road, St. Pete Beach, FL 33706",
+      "facts": {
+        "music_nights": "Wednesday Open Mic Night starting at 7pm; Friday live music on the patio ~7-10pm; Saturday live music on the patio ~7-10pm",
+        "genres": "unknown",
+        "cover": "unknown",
+        "setting": "outdoor",
+        "venue_type": "brewery",
+        "food": "full menu",
+        "ages": "unknown",
+        "area": "St. Pete Beach",
+        "tags": [
+          "family friendly",
+          "dog friendly",
+          "outdoor seating",
+          "dinner menu"
+        ]
+      },
+      "website": "https://mastrysbrewingco.com/",
+      "phone": "(727) 202-8045",
+      "source": "https://mastrysbrewingco.com/relax/",
+      "checked": "2026-12-25"
     },
     {
       "name": "Cage Brewing",
       "location": "2001 1st Ave S, St. Petersburg, FL 33712",
       "facts": {
-        "music_nights": "Live full-band music five nights a week",
+        "music_nights": "Live bands most nights of the week; Tuesday, Wednesday, and Thursday live music; Saturday and Sunday weekend shows",
         "genres": "unknown",
         "cover": "unknown",
         "setting": "mixed",
@@ -95,130 +118,57 @@
       },
       "website": "https://cagebrewing.com/",
       "phone": "(727) 201-4278",
-      "source": "https://cagebrewing.com/faq",
-      "checked": "2026-11-04"
+      "source": "https://cagebrewing.com/music",
+      "checked": "2026-12-25"
     },
     {
-      "name": "Bongos Beach Bar & Grille",
-      "location": "",
+      "name": "Lucky Lizard Tap House",
+      "location": "14953 Gulf Blvd, Madeira Beach, FL 33708",
       "facts": {
-        "music_nights": "Thursday through Sunday, 2pm-6pm",
-        "genres": "top 40, country, reggae",
-        "cover": "unknown",
-        "setting": "waterfront",
-        "venue_type": "bar",
-        "food": "full menu",
-        "ages": "unknown",
-        "area": "St. Pete Beach",
-        "tags": [
-          "waterfront",
-          "outdoor seating"
-        ]
-      },
-      "website": "https://www.bongosbeachbar.com/",
-      "phone": "",
-      "source": "https://www.bongosbeachbar.com/faq/",
-      "checked": "2026-11-04"
-    },
-    {
-      "name": "The Drunken Clam",
-      "location": "46 46th Avenue, St. Pete Beach, Florida, 33706",
-      "facts": {
-        "music_nights": "Tuesday through Saturday nights, 7pm-11pm",
-        "genres": "rock, blues, reggae",
-        "cover": "unknown",
-        "setting": "mixed",
-        "venue_type": "bar",
-        "food": "full menu",
-        "ages": "unknown",
-        "area": "St. Pete Beach",
-        "tags": [
-          "outdoor seating",
-          "dinner menu"
-        ]
-      },
-      "website": "https://www.drunkenclambar.com/",
-      "phone": "727-360-1800",
-      "source": "https://www.drunkenclambar.com/index.php",
-      "checked": "2026-11-04"
-    },
-    {
-      "name": "Ricky T's Bar & Grille",
-      "location": "10601 Gulf Boulevard, Treasure Island, FL 33706",
-      "facts": {
-        "music_nights": "Live entertainment seven nights a week; Front Patio Mon-Sun starting at 4:30pm; Back Bar Mon-Sun starting at 7:30pm",
+        "music_nights": "Live Music Every Friday 7pm-11pm; Live Music Every Saturday 2pm-5pm & 7pm-11pm",
         "genres": "unknown",
         "cover": "unknown",
         "setting": "mixed",
         "venue_type": "bar",
         "food": "full menu",
         "ages": "unknown",
-        "area": "Treasure Island",
+        "area": "Madeira Beach",
         "tags": [
           "outdoor seating",
-          "family friendly",
+          "dog friendly",
           "dinner menu",
-          "lively",
-          "late night"
+          "family friendly"
         ]
       },
-      "website": "https://rickytsbarandgrille.com/",
-      "phone": "727-363-7425",
-      "source": "https://rickytsbarandgrille.com/entertainment/",
-      "checked": "2026-11-04"
+      "website": "https://luckylizardtaphouse.com/",
+      "phone": "(727) 954-8618",
+      "source": "https://luckylizardtaphouse.com/johns-pass-restaurants-with-outdoor-seating-and-live-music/",
+      "checked": "2026-12-25"
     },
     {
-      "name": "O'Maddy's Bar and Grille",
-      "location": "5405 Shore Blvd, Gulfport, FL 33707",
+      "name": "Bamboo Beach Bar & Grill",
+      "location": "13025 Village Boulevard, Madeira Beach, FL 33708",
       "facts": {
-        "music_nights": "Live music everyday",
+        "music_nights": "daily live music",
         "genres": "unknown",
         "cover": "unknown",
-        "setting": "waterfront",
-        "venue_type": "restaurant",
+        "setting": "unknown",
+        "venue_type": "bar",
         "food": "full menu",
         "ages": "unknown",
-        "area": "Gulfport",
+        "area": "Madeira Beach",
         "tags": [
-          "waterfront",
-          "outdoor seating",
-          "dinner menu",
-          "dog friendly",
-          "lively"
-        ]
-      },
-      "website": "https://www.omaddys.com/",
-      "phone": "727-323-8643",
-      "source": "https://www.omaddys.com/",
-      "checked": "2026-11-04"
-    },
-    {
-      "name": "Sloppy Joe's on the Beach",
-      "location": "10650 Gulf Blvd, Treasure Island, FL",
-      "facts": {
-        "music_nights": "Live music weekly on our deck",
-        "genres": "acoustic",
-        "cover": "unknown",
-        "setting": "mixed",
-        "venue_type": "restaurant",
-        "food": "full menu",
-        "ages": "unknown",
-        "area": "Treasure Island",
-        "tags": [
-          "waterfront",
-          "outdoor seating",
-          "dog friendly",
           "dinner menu"
         ]
       },
-      "website": "https://www.sloppyjoesonthebeach.com/",
-      "phone": "(727) 367-1600",
-      "source": "https://www.sloppyjoesonthebeach.com/",
-      "checked": "2026-11-04"
+      "website": "https://www.bamboobeachbarandgrill.com/",
+      "phone": "(727) 398-5401",
+      "source": "https://www.bamboobeachbarandgrill.com/about-us",
+      "checked": "2026-12-25"
     }
   ],
-  "body_md": "Bars, restaurants, and a brewery in St. Pete Beach, Treasure Island, Gulfport, and St. Petersburg post live music or entertainment, including waterfront and outdoor settings. Some post music every day, and others on part of the week.\n\n## By night\n\n- **Monday:** Jimmy B's, Ka'Tiki, Ruby's Elixir, O'Maddy's, and Ricky T's.\n- **Tuesday:** Jimmy B's, Ka'Tiki, Ruby's Elixir, O'Maddy's, Ricky T's, and The Drunken Clam (7pm–11pm).\n- **Wednesday:** Jimmy B's, Ka'Tiki, Ruby's Elixir, O'Maddy's, Ricky T's, and The Drunken Clam (7pm–11pm).\n- **Thursday:** Jimmy B's, Ka'Tiki, Ruby's Elixir, O'Maddy's, Ricky T's, The Drunken Clam (7pm–11pm), and Bongos (2pm–6pm).\n- **Friday:** Jimmy B's, Ka'Tiki, Ruby's Elixir, O'Maddy's, Ricky T's, The Drunken Clam (7pm–11pm), and Bongos (2pm–6pm).\n- **Saturday:** Jimmy B's, Ka'Tiki, Ruby's Elixir, O'Maddy's, Ricky T's, The Drunken Clam (7pm–11pm), and Bongos (2pm–6pm).\n- **Sunday:** Jimmy B's, Ka'Tiki, Ruby's Elixir, O'Maddy's, Ricky T's, and Bongos (2pm–6pm).\n\n## Good to know\n\n- **Cover:** A cover charge is not listed.\n- **Setting:** Ka'Tiki is outdoor and waterfront; Bongos and O'Maddy's are waterfront; Jimmy B's is mixed, with an open air Gulf stage and a late night indoor stage; Sloppy Joe's is mixed and waterfront; Cage Brewing, The Drunken Clam, and Ricky T's are mixed with outdoor seating; Ruby's Elixir is indoor.\n- **Ages:** Ka'Tiki is 21+; Cage Brewing is all ages and family friendly; Ricky T's is family friendly.\n\n## FAQ\n\n### Which venues list music every day?\nJimmy B's lists live music 365 days a year; Ka'Tiki, Ruby's Elixir, and O'Maddy's list it every day; Ricky T's lists live entertainment seven nights a week.\n\n### What times are posted?\nRicky T's front patio starts at 4:30pm and the back bar at 7:30pm, and Ruby's Elixir lists an early set 6:30pm–9:30pm and a main set 10:00pm–2:00am, with late night weekend sets.\n\n### What do Cage Brewing and Sloppy Joe's list?\nCage Brewing lists live full band music five nights a week, and Sloppy Joe's lists acoustic music weekly on the deck.",
+  "body_md": "Waterfront and outdoor live music around St. Petersburg includes beach bars, downtown rooms, and brewery patios, with hours that change by night. Jimmy B’s Beach Bar, Ruby’s Elixir, and Bamboo Beach Bar & Grill list music every day; other spots publish specific nights.\n\n## By night\n- **Monday:** Jimmy B’s Beach Bar, Ruby’s Elixir, Bamboo Beach Bar & Grill.\n- **Tuesday:** Those three, plus Cage Brewing.\n- **Wednesday:** Those four, plus The Ale and the Witch (bluegrass jam, 7–9pm) and Mastry’s Brewing Co. (open mic from 7pm).\n- **Thursday:** Jimmy B’s Beach Bar, Ruby’s Elixir, Bamboo Beach Bar & Grill, Cage Brewing.\n- **Friday:** Jimmy B’s, Ruby’s Elixir, Bamboo, Mastry’s patio (about 7–10pm), Lucky Lizard Tap House (7–11pm).\n- **Saturday:** Jimmy B’s, Ruby’s Elixir (including 10pm–2am), Bamboo, Cage Brewing, Mastry’s patio (about 7–10pm), Lucky Lizard (2–5pm and 7–11pm).\n- **Sunday:** Jimmy B’s Beach Bar, Ruby’s Elixir, Bamboo Beach Bar & Grill, Cage Brewing.\n\n## Good to know\n- **Cover:** The Ale and the Witch lists outdoor courtyard concerts with no cover charge; cover is not listed for the other venues in this set.\n- **Setting:** Jimmy B’s has an open-air Gulf stage and a late-night indoor stage. Courtyard or patio music is listed at The Ale and the Witch and Mastry’s; Cage Brewing and Lucky Lizard are mixed; Ruby’s Elixir is indoor.\n- **Food and ages:** Mastry’s, Cage Brewing, Lucky Lizard, and Bamboo list a full menu. Cage Brewing lists all ages. Mastry’s, Cage, and Lucky Lizard are tagged family friendly and dog friendly; The Ale and the Witch is tagged dog friendly.\n\n## FAQ\n### Who has music every day?\nJimmy B’s Beach Bar (365 days, open-air and late-night indoor stages), Ruby’s Elixir (seven days a week), and Bamboo Beach Bar & Grill (daily live music).\n\n### Where is the music outside?\nJimmy B’s open-air stage overlooks the Gulf. The Ale and the Witch lists courtyard concerts; Mastry’s lists patio sets Friday and Saturday. Cage Brewing and Lucky Lizard list outdoor seating with mixed settings.\n\n### Who stays late?\nJimmy B’s is tagged late night and has a late-night indoor stage. Ruby’s Elixir is tagged late night and lists a Saturday set from 10:00pm to 2:00am.",
   "citations": [],
   "published": "2026-11-04",
-  "updated": "2026-11-04"
+  "updated": "2026-12-25"
 }
