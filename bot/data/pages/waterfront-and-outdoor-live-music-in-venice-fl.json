@@ -2,13 +2,13 @@
   "slug": "waterfront-and-outdoor-live-music-in-venice-fl",
   "title": "Waterfront and outdoor live music in Venice, FL",
   "city": "Venice",
-  "description": "Recurring waterfront and outdoor live music at restaurants and bars in and near Venice, Florida.",
+  "description": "Recurring live-music nights at waterfront, outdoor, and neighborhood venues in Venice, Nokomis, and Englewood.",
   "records": [
     {
       "name": "Captain Eddie's Seafood",
       "location": "107 E. Colonia Lane, Nokomis, FL 34275",
       "facts": {
-        "music_nights": "Seven nights a week, 5:30 P.M. to 8:30 P.M.",
+        "music_nights": "Live performances seven nights a week from 5:30 P.M. to 8:30 P.M.",
         "genres": "unknown",
         "cover": "unknown",
         "setting": "outdoor",
@@ -17,48 +17,50 @@
         "ages": "all ages",
         "area": "Nokomis",
         "tags": [
-          "date night",
           "family friendly",
+          "date night",
           "outdoor seating",
-          "dinner menu"
+          "dinner menu",
+          "lively"
         ]
       },
       "website": "https://www.captaineddiesseafood.com/",
       "phone": "(941) 484-4372",
       "source": "https://www.captaineddiesseafood.com/live-music/",
-      "checked": "2026-11-05"
+      "checked": "2026-12-31"
     },
     {
       "name": "Cafe Venice Restaurant & Bar",
-      "location": "101 W Venice Ave, Venice, FL 34285",
+      "location": "101 W Venice Ave, Venice FL 34285",
       "facts": {
-        "music_nights": "Mon, Thu, Fri & Sat 7-10pm",
-        "genres": "oldies, rock, jazz",
+        "music_nights": "Mon, Thu, Fri & Sat 7 - 10pm",
+        "genres": "unknown",
         "cover": "unknown",
         "setting": "unknown",
         "venue_type": "restaurant",
         "food": "full menu",
         "ages": "all ages",
-        "area": "Venice",
+        "area": "Downtown Venice",
         "tags": [
           "family friendly",
           "outdoor seating",
-          "dinner menu"
+          "dinner menu",
+          "date night"
         ]
       },
       "website": "https://www.cafevenicerestaurantandbar.com/",
       "phone": "941-484-1855",
       "source": "https://www.cafevenicerestaurantandbar.com/music",
-      "checked": "2026-11-05"
+      "checked": "2026-12-31"
     },
     {
       "name": "Paradise Grill",
       "location": "1097 N. Tamiami Trail, Nokomis, FL 34275",
       "facts": {
-        "music_nights": "Live music daily, 6 to 9 p.m. every night of the week",
-        "genres": "1950s-1980s hits",
+        "music_nights": "Live Music Daily; from 6 to 9 p.m. every night of the week",
+        "genres": "classic hits",
         "cover": "unknown",
-        "setting": "outdoor",
+        "setting": "mixed",
         "venue_type": "restaurant",
         "food": "full menu",
         "ages": "unknown",
@@ -72,62 +74,57 @@
       "website": "https://www.paradisegrillfl.com/",
       "phone": "(941) 786-1524",
       "source": "https://www.paradisegrillfl.com/about",
-      "checked": "2026-11-05"
+      "checked": "2026-12-31"
     },
     {
-      "name": "Pop's Sunset Grill",
-      "location": "Circuit Road, Nokomis, FL",
+      "name": "BrewBurgers Back Porch",
+      "location": "545 S Tamiami Trail, Venice Island, FL 34285",
       "facts": {
-        "music_nights": "Every day (Pop's Tiki or Pop's Courtyard); listed starts commonly 6pm, plus Saturday daytime sets and Sunday 10am",
-        "genres": "covers, acoustic",
+        "music_nights": "Local talent every Friday and Saturday",
+        "genres": "unknown",
         "cover": "unknown",
-        "setting": "waterfront",
+        "setting": "outdoor",
         "venue_type": "restaurant",
         "food": "full menu",
         "ages": "unknown",
-        "area": "Nokomis",
+        "area": "Venice Island",
         "tags": [
-          "waterfront",
           "outdoor seating",
-          "dance floor",
+          "dog friendly",
           "dinner menu"
         ]
       },
-      "website": "https://www.popssunsetgrill.com/",
-      "phone": "(941) 488-3177",
-      "source": "https://www.popssunsetgrill.com/entertainment/",
-      "checked": "2026-11-05"
+      "website": "https://brewburgers.com/back-porch/",
+      "phone": "(941) 477-0006",
+      "source": "https://brewburgers.com/back-porch/",
+      "checked": "2026-12-31"
     },
     {
-      "name": "SandBar Tiki & Grille",
-      "location": "1975 Beach Rd, Englewood, FL 34223",
+      "name": "3 Bridges Brewing",
+      "location": "1765 S Tamiami Trail, Venice, FL 34293",
       "facts": {
-        "music_nights": "Daily live music; events calendar commonly lists 6-10pm, with some afternoon and 7-11pm sets",
-        "genres": "rock, country, blues",
+        "music_nights": "fri/sat: live music",
+        "genres": "unknown",
         "cover": "unknown",
-        "setting": "mixed",
-        "venue_type": "restaurant",
+        "setting": "unknown",
+        "venue_type": "brewery",
         "food": "full menu",
-        "ages": "all ages",
-        "area": "Englewood",
+        "ages": "unknown",
+        "area": "Venice",
         "tags": [
-          "family friendly",
-          "dance floor",
-          "waterfront",
-          "outdoor seating",
           "dinner menu"
         ]
       },
-      "website": "https://www.sandbartikigrille.com/",
-      "phone": "941.460.8280",
-      "source": "https://www.sandbartikigrille.com/events/",
-      "checked": "2026-11-05"
+      "website": "https://3bridgesbrewing.com/",
+      "phone": "(941) 445-4067",
+      "source": "https://3bridgesbrewing.com/",
+      "checked": "2026-12-31"
     },
     {
       "name": "Farlow's On The Water",
       "location": "2080 S McCall Rd, Englewood, FL 34224",
       "facts": {
-        "music_nights": "Wed-Thu 6-9pm; Fri-Sat 6-10pm; Sun 5-8pm",
+        "music_nights": "Wed – Sun: Live Entertainment",
         "genres": "unknown",
         "cover": "unknown",
         "setting": "waterfront",
@@ -136,41 +133,42 @@
         "ages": "all ages",
         "area": "Englewood",
         "tags": [
-          "family friendly",
           "waterfront",
           "outdoor seating",
-          "dinner menu"
+          "dinner menu",
+          "family friendly"
         ]
       },
       "website": "https://www.farlowsonthewater.com/",
       "phone": "941.474.5343",
-      "source": "https://www.farlowsonthewater.com/events/",
-      "checked": "2026-11-05"
+      "source": "https://www.farlowsonthewater.com/general-info/",
+      "checked": "2026-12-31"
     },
     {
-      "name": "Sharky's On the Pier",
-      "location": "1600 Harbor Drive South, Venice, FL 34285",
+      "name": "White Elephant Pub",
+      "location": "",
       "facts": {
-        "music_nights": "Live music listed most evenings on the venue calendar, with sets shown as 6:00-10:00pm or 7:00-11:00pm",
-        "genres": "rock, reggae, country",
+        "music_nights": "Music each afternoon 1-5 pm, 6-10 pm week nights, & 7-11 pm Friday & Saturday; Karaoke 6-10 pm Wednesday & Sunday",
+        "genres": "unknown",
         "cover": "unknown",
         "setting": "waterfront",
-        "venue_type": "restaurant",
-        "food": "unknown",
+        "venue_type": "bar",
+        "food": "full menu",
         "ages": "unknown",
-        "area": "Venice",
+        "area": "Englewood",
         "tags": [
-          "waterfront"
+          "waterfront",
+          "dinner menu"
         ]
       },
-      "website": "https://www.sharkysonthepier.com/",
-      "phone": "941-488-1456",
-      "source": "https://www.sharkysonthepier.com/live-music",
-      "checked": "2026-11-05"
+      "website": "https://whiteelephantpub.com/",
+      "phone": "",
+      "source": "https://whiteelephantpub.com/",
+      "checked": "2026-12-31"
     }
   ],
-  "body_md": "Live music listings here include waterfront and outdoor restaurant settings in Venice, Nokomis, and Englewood. Checked 2026-11-05; Sharky's On the Pier lists music most evenings at 6:00–10:00 p.m. or 7:00–11:00 p.m.\n\n## By night\n\n- **Monday:** Captain Eddie's Seafood, Cafe Venice Restaurant & Bar, Paradise Grill, Pop's Sunset Grill, and SandBar Tiki & Grille.\n- **Tuesday:** Captain Eddie's Seafood, Paradise Grill, Pop's Sunset Grill, and SandBar Tiki & Grille.\n- **Wednesday:** Captain Eddie's Seafood, Paradise Grill, Pop's Sunset Grill, SandBar Tiki & Grille, and Farlow's On The Water.\n- **Thursday:** Captain Eddie's Seafood, Cafe Venice Restaurant & Bar, Paradise Grill, Pop's Sunset Grill, SandBar Tiki & Grille, and Farlow's On The Water.\n- **Friday:** Captain Eddie's Seafood, Cafe Venice Restaurant & Bar, Paradise Grill, Pop's Sunset Grill, SandBar Tiki & Grille, and Farlow's On The Water.\n- **Saturday:** Captain Eddie's Seafood, Cafe Venice Restaurant & Bar, Paradise Grill, Pop's Sunset Grill, SandBar Tiki & Grille, and Farlow's On The Water.\n- **Sunday:** Captain Eddie's Seafood, Paradise Grill, Pop's Sunset Grill, SandBar Tiki & Grille, and Farlow's On The Water.\n\n## Good to know\n\n- **Cover:** Not listed for these venues.\n- **Setting:** Outdoor: Captain Eddie's Seafood, Paradise Grill. Waterfront: Pop's Sunset Grill, Farlow's On The Water, Sharky's On the Pier. Mixed: SandBar Tiki & Grille, tagged waterfront.\n- **Food:** Full menu listed at Captain Eddie's Seafood, Cafe Venice Restaurant & Bar, Paradise Grill, Pop's Sunset Grill, SandBar Tiki & Grille, and Farlow's On The Water.\n\n## FAQ\n\n### Is music listed every night?\nCaptain Eddie's Seafood, Paradise Grill, Pop's Sunset Grill (Pop's Tiki or Pop's Courtyard), and SandBar Tiki & Grille list music daily, and Pop's also lists Saturday daytime sets and Sunday 10 a.m. sets.\n\n### Who lists all ages?\nAll ages is listed for Captain Eddie's Seafood, Cafe Venice Restaurant & Bar, SandBar Tiki & Grille, and Farlow's On The Water.\n\n### What genres are listed?\nListed genres include oldies, rock, jazz, 1950s–1980s hits, covers, acoustic, country, blues, and reggae.",
+  "body_md": "Live music near Venice, FL is listed at restaurants, a bar, and a brewery, including outdoor and waterfront settings. Days and hours below are from venue pages checked 2026-12-31; use each card for the address, phone, and site before you go.\n\n## By night\n- **Sunday:** Captain Eddie's Seafood (5:30–8:30 p.m.), Paradise Grill (6–9 p.m.), Farlow's On The Water, and White Elephant Pub (1–5 p.m.; karaoke 6–10 p.m.).\n- **Monday:** Captain Eddie's Seafood, Paradise Grill, Cafe Venice Restaurant & Bar (7–10 p.m.), and White Elephant Pub (1–5 p.m. and 6–10 p.m.).\n- **Tuesday:** Captain Eddie's Seafood, Paradise Grill, and White Elephant Pub (1–5 p.m. and 6–10 p.m.).\n- **Wednesday:** Captain Eddie's Seafood, Paradise Grill, Farlow's On The Water, and White Elephant Pub (1–5 p.m., 6–10 p.m. music, karaoke 6–10 p.m.).\n- **Thursday:** Captain Eddie's Seafood, Paradise Grill, Cafe Venice Restaurant & Bar (7–10 p.m.), Farlow's On The Water, and White Elephant Pub (1–5 p.m. and 6–10 p.m.).\n- **Friday:** Those Thursday venues, plus BrewBurgers Back Porch and 3 Bridges Brewing; White Elephant Pub lists 7–11 p.m., Cafe Venice 7–10 p.m.\n- **Saturday:** Captain Eddie's Seafood, Paradise Grill, Cafe Venice Restaurant & Bar (7–10 p.m.), BrewBurgers Back Porch, 3 Bridges Brewing, Farlow's On The Water, and White Elephant Pub (7–11 p.m.).\n\n## Good to know\n- Cover is not listed for any of these venues.\n- Outdoor settings: Captain Eddie's Seafood and BrewBurgers Back Porch. Waterfront: Farlow's On The Water and White Elephant Pub. Paradise Grill is mixed; Cafe Venice and 3 Bridges Brewing do not list a setting.\n- All seven list a full menu. All ages: Captain Eddie's Seafood, Cafe Venice Restaurant & Bar, and Farlow's On The Water. Paradise Grill lists classic hits.\n\n## FAQ\n### Who lists live music every night?\nCaptain Eddie's Seafood (5:30–8:30 p.m.) and Paradise Grill (6–9 p.m.) list music seven nights; White Elephant Pub lists afternoon music daily plus evening sets.\n### Where is music only on Friday and Saturday?\nBrewBurgers Back Porch lists local talent Friday and Saturday; 3 Bridges Brewing lists live music Friday and Saturday.\n### Which listings name outdoor seating or a dog-friendly tag?\nOutdoor seating is tagged at Captain Eddie's Seafood, Cafe Venice Restaurant & Bar, Paradise Grill, BrewBurgers Back Porch, and Farlow's On The Water; BrewBurgers Back Porch is also tagged dog friendly.",
   "citations": [],
   "published": "2026-11-05",
-  "updated": "2026-11-05"
+  "updated": "2026-12-31"
 }
